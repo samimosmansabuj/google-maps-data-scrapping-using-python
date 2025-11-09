@@ -1,0 +1,9 @@
+file
+template
+
+*pyc
+*png
+*jpg
+*html
+
+.env
